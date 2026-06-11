@@ -4,8 +4,8 @@ Usa este documento para demostrar que aplicaste correcciones reales. Debes inclu
 
 | Correccion | Antes | Despues | Archivo modificado | Por que mejora el proyecto? |
 |---|---|---|---|---|
-| | evidencias/antes/... | evidencias/despues/... | | |
-| | evidencias/antes/... | evidencias/despues/... | | |
+| Implementación de SweetAlert2 en borrado | ![Antes](../evidencias/antes/bug-002.png) | ![Después](../evidencias/despues/bug-002-fijado.png) | src/js/qa.js | Evita la pérdida accidental de datos del registro de bugs. |
+| Validación de longitud de texto | ![Antes](../evidencias/antes/bug-001.png) | ![Después](../evidencias/despues/bug-001-fijado.png) | src/js/validaciones.js | Asegura que la información ingresada sea descriptiva y útil para el equipo. |
 
 ## Ejemplo de buena justificacion
 

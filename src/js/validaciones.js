@@ -5,8 +5,8 @@ export function limpiarTexto(value) {
 export function validarBug(formData) {
   const errores = [];
 
-  if (!limpiarTexto(formData.titulo)) {
-    errores.push('Describe el error encontrado.');
+  if (limpiarTexto(formData.titulo).length < 10) {
+    errores.push('El título del bug debe tener al menos 10 caracteres.');
   }
 
   if (!limpiarTexto(formData.area)) {
@@ -17,14 +17,17 @@ export function validarBug(formData) {
     errores.push('Selecciona una prioridad.');
   }
 
-  if (!limpiarTexto(formData.correccion)) {
-    errores.push('Explica la correccion aplicada o propuesta.');
+  if (limpiarTexto(formData.correccion).length < 15) {
+    errores.push('La explicación de la corrección debe ser más detallada (min. 15 caracteres).');
   }
 
-  // TODO ESTUDIANTE:
-  // Mejora esta validacion para exigir una ruta de evidencia real.
-  // Ejemplo esperado: evidencias/antes/bug-004.png
-  // Este punto hace parte de la actividad de QA final.
+  // Mejora de validación de ruta de evidencia (Reto obligatorio 1)
+  const evidenciaPath = limpiarTexto(formData.evidencia);
+  const regexPath = /^evidencias\/(antes|despues|consola)\/[\w-]+\.(png|jpg|jpeg)$/;
+  
+  if (!regexPath.test(evidenciaPath)) {
+    errores.push('La ruta de evidencia debe seguir el formato: evidencias/carpeta/archivo.png');
+  }
 
   return errores;
 }

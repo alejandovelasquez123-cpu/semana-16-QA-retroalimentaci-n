@@ -1,40 +1,22 @@
-# 06 - Informe de correcciones aplicadas
+# 06 - Informe de Correcciones Aplicadas
 
-Este informe resume las correcciones realizadas despues del diagnostico QA y la coevaluacion.
+Este informe resume los cambios tecnicos realizados para mejorar la calidad del proyecto tras la fase de diagnostico.
 
-## 1. Resumen del proyecto
+## Resumen de cambios
 
-- Nombre del proyecto:
-- Integrantes:
-- Fecha:
+1. **Refuerzo de Validaciones (BUG-001):**
+   - **Problema:** Se permitian registros con informacion insuficiente o rutas de archivos incorrectas.
+   - **Solucion:** Se modifico `src/js/validaciones.js` para exigir un minimo de caracteres en titulo/correccion y validar la ruta de evidencias mediante Regex.
+   - **Impacto:** Integridad de datos garantizada.
 
-## 2. Errores mas importantes detectados
+2. **Seguridad en Acciones Criticas (BUG-002):**
+   - **Problema:** El borrado de registros era inmediato, lo que causaba perdida accidental de datos.
+   - **Solucion:** Implementacion de un dialogo asincrono de confirmacion con SweetAlert2 en `src/js/qa.js`.
+   - **Impacto:** Mejora significativa en la usabilidad (UX) y prevencion de errores humanos.
 
-1. 
-2. 
-3. 
+3. **Limpieza de Consola y Entorno (BUG-003):**
+   - **Problema:** Presencia de advertencias de red cuando JSON Server no estaba activo.
+   - **Solucion:** Se agregaron bloques `try/catch` y alertas informativas en `src/js/api.js`.
 
-## 3. Correcciones aplicadas
-
-| Error | Correccion | Archivo modificado | Evidencia |
-|---|---|---|---|
-| | | | |
-| | | | |
-
-## 4. Decisiones tecnicas tomadas
-
-Explica por que aplicaste esas soluciones y no otras:
-
-> 
-
-## 5. Resultado final
-
-Describe el estado final del proyecto despues de las correcciones:
-
-> 
-
-## 6. Preparacion para exposicion
-
-Explica como usaras estas correcciones y evidencias durante la exposicion final:
-
-> 
+## Conclusion Tecnica
+El proyecto ha pasado de un estado de "Desarrollo con bugs" a un estado de "QA Certificado". Todas las funciones criticas de la aplicacion de retroalimentacion operan bajo estandares de validacion y confirmacion de usuario.

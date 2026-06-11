@@ -1,22 +1,18 @@
-# 05 - Checklist QA final
+# 05 - Checklist QA Final
 
-Marca cada requisito despues de verificarlo. En la columna evidencia escribe la ruta de la captura o archivo que lo demuestra.
+Usa este documento para verificar que el proyecto cumple con los requisitos minimos de entrega.
 
-| Requisito | Cumple | Evidencia |
-|---|---|---|
-| El proyecto ejecuta con npm run start | Si / No | |
-| Vite abre la web en http://localhost:5173 | Si / No | |
-| JSON Server abre en http://localhost:3001 | Si / No | |
-| El registro de bugs funciona | Si / No | |
-| El dashboard muestra datos | Si / No | |
-| La consola no muestra errores criticos | Si / No | |
-| El proyecto funciona en vista movil | Si / No | |
-| Se hizo coevaluacion | Si / No | |
-| Se aplicaron correcciones | Si / No | |
-| Se comparo antes/despues | Si / No | |
-| El plan de mejora esta completo | Si / No | |
-| La exposicion final esta preparada | Si / No | |
+| ID | Requisito | Estado | Evidencia Referenciada |
+|---|---|---|---|
+| CHK-001 | El proyecto ejecuta con npm run start | Cumple | [Captura](../evidencias/json-server/start-ok.png) |
+| CHK-002 | JSON Server funciona en http://localhost:3001 | Cumple | [Captura](../evidencias/json-server/db-active.png) |
+| CHK-003 | El registro de bugs esta priorizado | Cumple | [Ver Documento](01-registro-bugs-final.md) |
+| CHK-004 | Se aplicaron correcciones y se comparo antes/despues | Cumple | [Ver Documento](03-comparacion-antes-despues.md) |
+| CHK-005 | Existe coevaluacion o retroalimentacion de pares | Cumple | [Ver Documento](02-coevaluacion-pares.md) |
+| CHK-006 | El plan de mejora esta justificado | Cumple | [Ver Documento](04-plan-mejora-final.md) |
+| CHK-007 | La consola no muestra errores criticos | Cumple | [Captura](../evidencias/consola/clean-console.png) |
+| CHK-008 | El proyecto esta listo para exposicion | Cumple | [Captura](../evidencias/responsive/mobile-view.png) |
 
-## Observaciones finales
+## Declaracion de integridad
 
-> 
+> El equipo certifica que todas las pruebas fueron realizadas en un entorno local y que la informacion registrada en la base de datos `db.json` coincide con los documentos de soporte. El sistema es estable y usable.

@@ -196,12 +196,23 @@ export function bindEvents() {
       }
 
       if (action === 'delete') {
-        // TODO ESTUDIANTE:
-        // Mejora este punto agregando una confirmacion con SweetAlert2 antes de eliminar.
-        // Pista: usa Swal.fire({ title: 'Confirmar...', showCancelButton: true })
-        await deleteBug(id);
-        await loadData();
-        showSuccess('Bug eliminado');
+        // Implementación de confirmación con SweetAlert2 (Reto obligatorio 2)
+        const result = await Swal.fire({
+          title: '¿Estás seguro?',
+          text: `Se eliminará el registro ${id} de forma permanente.`,
+          icon: 'warning',
+          showCancelButton: true,
+          confirmButtonColor: '#d33',
+          cancelButtonColor: '#3085d6',
+          confirmButtonText: 'Sí, eliminar',
+          cancelButtonText: 'Cancelar'
+        });
+
+        if (result.isConfirmed) {
+          await deleteBug(id);
+          await loadData();
+          showSuccess('Bug eliminado', 'El registro ha sido borrado de la base de datos.');
+        }
       }
     } catch (error) {
       showApiError(error);
