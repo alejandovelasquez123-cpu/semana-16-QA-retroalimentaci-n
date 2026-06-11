@@ -1,3 +1,6 @@
-# Evidencias: consola
+# Evidencia: Consola Limpia
 
-Guarda aqui las capturas correspondientes a esta categoria. Usa nombres claros y relaciona cada captura con los documentos de la carpeta docs/.
+Muestra que la aplicación no genera errores críticos de ejecución ni advertencias de recursos faltantes (como el favicon).
+
+### Captura de Consola
+!Consola Limpia

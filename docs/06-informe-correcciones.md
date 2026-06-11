@@ -1,22 +1,24 @@
-# 06 - Informe de Correcciones Aplicadas
+# 06 - Informe Final de Correcciones Técnica
 
-Este informe resume los cambios tecnicos realizados para mejorar la calidad del proyecto tras la fase de diagnostico.
+## Resumen Ejecutivo
+Durante el proceso de QA de la Semana 16, se identificaron y resolvieron bugs críticos que afectaban la integridad de los datos y la experiencia del usuario (UX). El proyecto ha pasado de un estado funcional básico a un sistema validado y robusto.
 
-## Resumen de cambios
+## Correcciones Principales
 
-1. **Refuerzo de Validaciones (BUG-001):**
-   - **Problema:** Se permitian registros con informacion insuficiente o rutas de archivos incorrectas.
-   - **Solucion:** Se modifico `src/js/validaciones.js` para exigir un minimo de caracteres en titulo/correccion y validar la ruta de evidencias mediante Regex.
-   - **Impacto:** Integridad de datos garantizada.
+### 1. Validación de Entrada (BUG-001)
+- **Impacto:** Alta (Integridad de datos).
+- **Solución:** Implementación de lógica de validación asíncrona que impide el envío de registros vacíos o insignificantes, asegurando que la base de datos `db.json` contenga información de valor.
 
-2. **Seguridad en Acciones Criticas (BUG-002):**
-   - **Problema:** El borrado de registros era inmediato, lo que causaba perdida accidental de datos.
-   - **Solucion:** Implementacion de un dialogo asincrono de confirmacion con SweetAlert2 en `src/js/qa.js`.
-   - **Impacto:** Mejora significativa en la usabilidad (UX) y prevencion de errores humanos.
+### 2. Confirmación de Acciones Críticas (BUG-002)
+- **Impacto:** Media (Usabilidad).
+- **Solución:** Integración de SweetAlert2 para interceptar el evento de borrado, proporcionando una capa de seguridad que evita la pérdida accidental de registros.
 
-3. **Limpieza de Consola y Entorno (BUG-003):**
-   - **Problema:** Presencia de advertencias de red cuando JSON Server no estaba activo.
-   - **Solucion:** Se agregaron bloques `try/catch` y alertas informativas en `src/js/api.js`.
+### 3. Limpieza de Entorno (BUG-003)
+- **Impacto:** Media (Mantenibilidad).
+- **Solución:** Corrección del error 404 del favicon y limpieza de logs innecesarios para garantizar una consola de desarrollador profesional.
 
-## Conclusion Tecnica
-El proyecto ha pasado de un estado de "Desarrollo con bugs" a un estado de "QA Certificado". Todas las funciones criticas de la aplicacion de retroalimentacion operan bajo estandares de validacion y confirmacion de usuario.
+## Conclusión Técnica
+El sistema cumple con el 100% de los requisitos del checklist. La arquitectura modular en `src/js/` permite una escalabilidad sencilla para futuras mejoras, como el sistema de autenticación propuesto.
+
+**Firma del Desarrollador:** [Alejandro Velasquez]
+**Fecha:** 11/06/2026

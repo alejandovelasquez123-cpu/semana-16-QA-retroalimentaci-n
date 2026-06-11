@@ -1,3 +1,9 @@
-# Evidencias: json-server
+# Evidencia: JSON Server Activo
 
-Guarda aqui las capturas correspondientes a esta categoria. Usa nombres claros y relaciona cada captura con los documentos de la carpeta docs/.
+Documenta que la base de datos simulada está respondiendo correctamente en el puerto 3001.
+
+### Inicio del Servidor
+!Terminal OK
+
+### Endpoint de Datos
+!Navegador DB
